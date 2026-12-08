@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurlysa | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <div class="logo">N.</div>
+        <a href="#home" title="Home">⌂</a>
+        <a href="#about" title="About">♡</a>
+        <a href="#gallery" title="Gallery">▧</a>
+        <a href="#skills" title="Skills">✧</a>
+        <a href="#profile" title="Profile">◎</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- 1. Hero Section: Transparent Image Text -->
+        <section id="home" class="hero">
+            <div class="hero-overlay">
+                <p class="eyebrow">WELCOME TO MY PERSONAL SPACE</p>
+                <h1>Hello, I'm <span>Nurlysa.</span></h1>
+                <h2>Computer Science Student</h2>
+                <p>
+                    Exploring technology, discovering creativity,
+                    and creating possibilities for the future.
+                </p>
+                <a href="#about" class="primary-btn">Discover More ↗</a>
+            </div>
+            <div class="hero-label">PERSONAL PORTFOLIO · 2026</div>
+        </section>
+
+        <!-- 2. About Me -->
+        <section id="about" class="section about-section">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>A Little About <span>Me</span></h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="images/profile.jpg" alt="Nurlysa profile picture">
+                </div>
+
+                <div class="about-text">
+                    <h3>Curious Mind, Creative Soul.</h3>
+                    <p>
+                        Hi! I'm Nurlysa, a Computer Science student
+                        with an interest in technology, networking,
+                        and the world of digital innovation.
+                    </p>
+                    <p>
+                        I enjoy learning new things, exploring
+                        creative ideas, travelling, photography,
+                        and discovering how technology can make
+                        everyday life better.
+                    </p>
+
+                    <div class="info-grid">
+                        <div><strong>Education</strong><span>Bachelor's Degree</span></div>
+                        <div><strong>University</strong><span>Universiti Malaysia Terengganu</span></div>
+                        <div><strong>Field</strong><span>Computer Science</span></div>
+                        <div><strong>Interests</strong><span>Technology & Photography</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Form on Image -->
+        <section class="login-section">
+            <div class="login-card">
+                <div class="login-image">
+                    <div class="image-caption">
+                        <p class="eyebrow">LET'S CONNECT</p>
+                        <h2>Stay Connected.</h2>
+                        <p>Every connection begins with a hello.</p>
+                    </div>
+                </div>
+
+                <div class="login-form">
+                    <p class="eyebrow">WELCOME</p>
+                    <h2>Say Hello!</h2>
+                    <p class="form-description">Leave your details to connect with me.</p>
+
+                    <form id="contactForm">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Write something..." rows="3" required></textarea>
+
+                        <button type="submit" class="primary-btn">Send Message ↗</button>
+                    </form>
+                    <p id="formResponse"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="section gallery-section">
+            <div class="section-heading">
+                <p class="eyebrow">LITTLE MOMENTS</p>
+                <h2>My <span>Gallery</span></h2>
+                <p>A collection of things that inspire me.</p>
+            </div>
+
+            <div class="slideshow">
+                <img id="slideImage" src="images/slide1.jpg" alt="Portfolio gallery">
+                <div class="slide-caption" id="slideCaption">Exploring New Places</div>
+                <div class="slide-counter" id="slideCounter">01 / 03</div>
+            </div>
+
+            <div class="slide-dots">
+                <button class="dot active" onclick="showSlide(0)" aria-label="Slide 1"></button>
+                <button class="dot" onclick="showSlide(1)" aria-label="Slide 2"></button>
+                <button class="dot" onclick="showSlide(2)" aria-label="Slide 3"></button>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card -->
+        <section id="profile" class="section profile-section">
+            <div class="section-heading">
+                <p class="eyebrow">THE PERSON BEHIND THE PAGE</p>
+                <h2>My <span>Profile</span></h2>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-cover"></div>
+                <img src="images/profile.jpg" alt="Nurlysa" class="profile-avatar">
+
+                <div class="profile-info">
+                    <h2>Nurlysa</h2>
+                    <p class="profile-role">Computer Science Student</p>
+                    <p>
+                        Passionate about technology, creativity,
+                        and continuous learning.
+                    </p>
+
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://github.com/Lysazz/S80246_CSF3133_K1.git" target="_blank" rel="noopener">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Progress Bar -->
+        <section id="skills" class="section skills-section">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M LEARNING</p>
+                <h2>My Technical <span>Skills</span></h2>
+                <p>My current learning journey and progress.</p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skill">
+                    <div class="skill-label"><span>HTML & CSS</span><span>85%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="85"></div></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label"><span>Java</span><span>70%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="70"></div></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label"><span>JavaScript</span><span>65%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="65"></div></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label"><span>MySQL</span><span>75%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="75"></div></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label"><span>Networking</span><span>80%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-progress="80"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section -->
+        <section class="section faq-section">
+            <div class="section-heading">
+                <p class="eyebrow">A FEW MORE THINGS</p>
+                <h2>Frequently Asked <span>Questions</span></h2>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What are your interests?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>I enjoy photography, travelling, music,
+                        technology, and exploring creative ideas.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What are your technical interests?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>I'm interested in networking, Internet of Things
+                        (IoT), web development, and digital technology.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What are your future goals?
+                        <span>+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>My goal is to continuously improve my technical
+                        skills and build meaningful technology solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <h2>Thank You for Visiting ♡</h2>
+            <p>Designed & Created by Nurlysa</p>
+            <p>© 2026 Personal Portfolio. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
