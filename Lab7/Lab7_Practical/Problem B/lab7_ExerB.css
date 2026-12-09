@@ -1,0 +1,395 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* SIDE NAVIGATION */
+.side-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 180px;
+    height: 100%;
+    background-color: #171717;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    z-index: 1000;
+}
+
+.side-nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.side-nav a:hover {
+    color: #E53935;
+    padding-left: 8px;
+}
+
+/* MAIN CONTENT */
+header,
+section,
+footer {
+    margin-left: 180px;
+}
+
+/* BANNER */
+header {
+    height: 450px;
+    position: relative;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("fitness-banner.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 65px 8%;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+section p {
+    color: #666666;
+}
+
+/* ABOUT SECTION */
+#about {
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* COACH SECTION */
+#coach {
+    background-color: #F2F2F2;
+    text-align: center;
+}
+
+.coach-card {
+    background-color: #FFFFFF;
+    max-width: 650px;
+    margin: 30px auto 0;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.coach-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.coach-card h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.coach-card p {
+    margin: 10px 0;
+}
+
+.coach-card a {
+    display: inline-block;
+    color: #D62828;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+.coach-card a:hover {
+    text-decoration: underline;
+}
+
+.coach-card button {
+    background-color: #D62828;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.coach-card button:hover {
+    background-color: #A91D1D;
+}
+
+/* JOIN SECTION */
+#join {
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+.form-background {
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("fitness-bg.png") center/cover no-repeat;
+    padding: 45px 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.registration-form {
+    background-color: #FFFFFF;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* FORM FIELDS */
+.registration-form label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.registration-form input,
+.registration-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+    outline: none;
+    border-color: #D62828;
+}
+
+/* PROGRESS BAR */
+.progress-container {
+    margin: 15px 0;
+}
+
+.progress-track {
+    width: 100%;
+    height: 12px;
+    background-color: #DDDDDD;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#bar {
+    width: 0%;
+    height: 100%;
+    background-color: #D62828;
+    transition: width 0.3s;
+}
+
+#progress-text,
+#progress-message {
+    font-size: 13px;
+    margin-top: 6px;
+    color: #555555;
+}
+
+/* SUBMIT BUTTON */
+.registration-form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    background-color: #D62828;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.registration-form button:hover {
+    background-color: #A91D1D;
+}
+
+/* FOOTER */
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .side-nav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        flex-direction: row;
+        justify-content: center;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    header,
+    section,
+    footer {
+        margin-left: 0;
+    }
+
+    header {
+        height: 350px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .registration-form {
+        padding: 20px;
+    }
+}
+
+/* FIX BANNER LAYOUT */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    margin-left: 180px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    text-align: center;
+    color: white;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.banner-text h1 {
+    font-size: 42px;
+}
+
+@media (max-width: 768px) {
+    .banner {
+        margin-left: 0;
+        height: 350px;
+    }
+
+    .banner-text {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .banner-text h1 {
+        font-size: 30px;
+    }
+}
+/* FIX COACH PROFILE IMAGE */
+#coach img {
+    width: 120px !important;
+    height: 120px !important;
+    max-width: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* FIX HORIZONTAL ALIGNMENT */
+.banner {
+    width: calc(100% - 180px);
+    margin-left: 180px;
+    position: relative;
+    height: 450px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Keep all sections within screen */
+header,
+section,
+footer {
+    margin-left: 180px;
+    width: auto;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .banner {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    header,
+    section,
+    footer {
+        margin-left: 0;
+        width: 100%;
+    }
+}

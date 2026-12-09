@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Original Code Error Identification
+    1. Line 8: Banner position was static instead of relative.
+    2. Line 12: Background used rgb() instead of rgba().
+    3. Line 39: Wrong class name "slides" instead of "slide".
+    4. Line 45: Incorrect slideshow array index.
+    5. Line 46: setTimeout called showSlides() immediately.
+    6. Line 51: Wrong ID "Join" instead of "join".
+    7. Line 52: Progress condition could exceed 100.
+    8. Line 54: Progress bar width was missing percentage unit.
+    9. Line 58: Missing dot in querySelector(".collapsible").
+    10. Line 61: Assignment operator used instead of comparison.
+    -->
+
+    <!-- Side Navigation -->
+    <nav class="side-nav">
+        <div class="nav-logo">EcoKampus.</div>
+
+        <p class="nav-label">MENU</p>
+
+        <a href="#home">Home</a>
+        <a href="#progress">Progress</a>
+        <a href="#faq">FAQ</a>
+
+        <div class="nav-footer">
+            <p>GREEN CAMPUS</p>
+            <small>Small actions, big impact.</small>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Banner Section -->
+        <header class="banner" id="home">
+
+            <img src="banner.jpg"
+                 alt="Students cleaning the beach">
+
+            <div class="banner-overlay">
+                <p class="banner-tag">ECO FRIENDLY • CAMPUS COMMUNITY</p>
+
+                <h1>EcoKampus<br>Volunteer Day</h1>
+
+                <p>Be part of the change. Make our campus greener.</p>
+
+                <a href="#progress" class="banner-button">
+                    Join the Movement
+                </a>
+            </div>
+
+        </header>
+
+        <!-- Introduction -->
+        <section class="intro">
+            <p class="section-label">OUR MISSION</p>
+
+            <h2>Small Actions.<br>Greener Future.</h2>
+
+            <p>
+                Together, we can create a cleaner and healthier
+                environment through volunteering, recycling
+                and environmental awareness.
+            </p>
+        </section>
+
+        <!-- Automatic Slideshow -->
+        <section class="activities">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">GET INVOLVED</p>
+                    <h2>Our Activities</h2>
+                </div>
+            </div>
+
+            <div class="slideshow-container">
+
+                <div class="slide">
+                    <img src="photo1.jpg" alt="Beach clean-up">
+                    <div class="slide-caption">01 / Beach Clean-up</div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo2.jpg" alt="Tree planting">
+                    <div class="slide-caption">02 / Tree Planting</div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo3.jpg" alt="Recycling booth">
+                    <div class="slide-caption">03 / Recycling Booth</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Registration Progress -->
+        <section class="progress-section" id="progress">
+
+            <p class="section-label">BE PART OF US</p>
+
+            <h2>Volunteer Registration</h2>
+
+            <p class="section-description">
+                Every volunteer makes a difference.
+                Track our registration progress below.
+            </p>
+
+            <div class="progress-info">
+                <span>Registration Progress</span>
+                <span id="progress-text">0%</span>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+
+            <button id="join" type="button">
+                Join as Volunteer +
+            </button>
+
+            <button id="reset" type="button">
+                Reset
+            </button>
+
+            <p id="full-message"></p>
+
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+
+            <p class="section-label">NEED TO KNOW?</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <!-- FAQ 1 -->
+            <button class="collapsible" type="button">
+                Who can join?
+                <span>+</span>
+            </button>
+
+            <div class="content">
+                <p>All UMT students are welcome to join.</p>
+            </div>
+
+            <!-- FAQ 2 -->
+            <button class="collapsible" type="button">
+                Do I need to bring any equipment?
+                <span>+</span>
+            </button>
+
+            <div class="content">
+                <p>
+                    Basic cleaning equipment will be provided.
+                    You may also bring your own reusable water bottle.
+                </p>
+            </div>
+
+            <!-- FAQ 3 -->
+            <button class="collapsible" type="button">
+                What should I wear?
+                <span>+</span>
+            </button>
+
+            <div class="content">
+                <p>
+                    Wear comfortable clothes and covered shoes
+                    suitable for outdoor activities.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <h3>EcoKampus.</h3>
+            <p>Growing a greener tomorrow, together.</p>
+            <small>© 2026 EcoKampus Volunteer Day</small>
+        </footer>
+
+    </main>
+
+</body>
+</html>
