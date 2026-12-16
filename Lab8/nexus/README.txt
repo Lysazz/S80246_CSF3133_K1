@@ -1,3 +1,49 @@
-Nexus — IT Company & Software Agency Website Template
 
-Nexus is a modern, free website template for IT companies, software agencies and tech startups. It ships with two complete, responsive pages — a rich homepage and a detailed services & process page — featuring a deep indigo-ink design with electric violet and cyan accents, gradient-mesh hero and CTA bands, glassy cards, count-up metrics, a testimonial slider and an accessible contact form. It is built on Bootstrap 5 with vanilla JavaScript only (no jQuery), and all CSS and JS assets are self-hosted. Nexus is free for both personal and commercial use.
+FutureTech Solutions - IT Consulting Company Website
+
+PROJECT DESCRIPTION
+
+FutureTech Solutions is a responsive business website
+developed for a fictional IT consulting company.
+
+The website provides information about the company,
+its services and allows customers to submit enquiries.
+
+WEBSITE PAGES
+
+1. Home Page
+   Introduction and company highlights.
+
+2. About Page
+   Company background, mission, vision and core values.
+
+3. Services Page
+   IT Consulting, Network Solutions, Cybersecurity
+   and Cloud Computing.
+
+4. Contact Page
+   Contact information and customer enquiry form.
+
+TECHNOLOGIES USED
+
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript
+- Visual Studio Code
+
+FEATURES
+
+- Responsive website layout
+- Navigation menu
+- Four separate website pages
+- Interactive contact form
+- Form validation
+- Enquiry success popup
+
+NOTE
+
+The contact form currently uses client-side validation
+and does not store or transmit enquiry data.
+
+Original website template: Nexus
